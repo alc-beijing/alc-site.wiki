@@ -153,7 +153,7 @@ Apache 使用 [ezmlm](http://www.ezmlm.org/)。 更多详情需要参见其它[�
     </podling>
 ```
 3. svn commit -m "add HugeGraph project"
-4. 申请域名，参考 https://issues.apache.org/jira/browse/INFRA-22815
+4. 申请LDAP和DNS，参考 https://issues.apache.org/jira/browse/INFRA-22815 （注意，光申请LDAP还不够）
 5. 创建邮件列表：https://selfserve.apache.org/mail.html 
 6. 在`content/projects/` 下新建项目文件 hugegraph.xml，建议找一个已有的孵化项目拷贝过来修改。
 ``
