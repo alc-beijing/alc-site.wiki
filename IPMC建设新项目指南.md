@@ -595,3 +595,20 @@ publish:
 
 11. 设置 wiki仓库地址，用如下工具：https://selfserve.apache.org/confluence.html 
 12. 按照 项目状态页面上列举的事情逐一完成 https://incubator.apache.org/projects/hugegraph.html 
+
+
+**NOTE**
+
+关于 `github` 迁移仓库前的一些 `CI/Workflow` 补充, 核心是需要将原有 `repository settings` 中的各种配置仔细确认一遍:
+- 需提前检查 settings 的相关 LOGO, Tag, Intro 等信息是否设置正确, 后续默认无设置权限
+- 如果原本在 organization 级别设置了共享的 `token/secret`, 请务必将其转换为**仓库**级别, 否则迁移后 org 级别属性会全部失效
+- 请检查 `github actions` 的使用符合 `Apache Workflow` 规范, 否则迁移后无法运行 (优先使用 `Github/Apache` 官方的 action)
+- 请确认 `github action/app` 中的 `required` 权限, 以及是否允许强合 PR 等**关键权限**, 以免后续缺乏合并权限
+- 如需要重命名仓库, 建议提前修改
+
+
+下面是 `Apache Github Actions` 限定的细节参考, 更多信息可参考官方 `WiKi/JIRA`
+
+
+> Actions in this workflow must be: within a repository owned by apache, created by GitHub, verified in the GitHub Marketplace, or matching the following:
+*/*@[a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9][a-f0-9]+, AdoptOpenJDK/install-jdk@*, JamesIves/github-pages-deploy-action@5dc1d5a192aeb5ab5b7d5a77b7d36aea4a7f5c92, TobKed/label-when-approved-action@*, actions-cool/issues-helper@*, actions-rs/*, al-cheb/configure-pagefile-action@*, amannn/action-semantic-pull-request@*, apache/*, burrunan/gradle-cache-action@*, bytedeco/javacpp-presets/.github/actions/*, chromaui/action@*, codecov/codecov-action@*, conda-incubator/setup-miniconda@*, container-tools/kind-action@*, container-tools/microshift-action@*, dawidd6/action-download-artifact@*, delaguardo/setup-graalvm@*, docker://jekyll/jekyll:*, docker://pandoc/core:2.9, eps1lon/actions-label-merge-conflict@*, gaurav-nelson/github-action-ma...
