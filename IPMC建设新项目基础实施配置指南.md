@@ -100,7 +100,7 @@ Apache 使用 [ezmlm](http://www.ezmlm.org/)。 更多详情需要参见其它[�
 
 绝大多数资源都可以通过[自助服务](https://selfserve.apache.org/)来建立，包括设置Git仓库、邮件列表、JIRA、Confluence Wiki。
 
-## JRIA
+## JIRA
 
 要申请JIRA，从[这里](https://selfserve.apache.org/jira.html)申请。
 
