@@ -3,7 +3,7 @@
 
 本文适用于项目已经在 general@incubator.apache.org 投票通过的孵化器项目，后续由Mentor创建各种基础设施的过程。
 
-# 介绍
+# 项目元信息介绍
 
 在孵化器PMC (IPMC)接受了一个podling（指新项目）后，需要有一个导师设置如下内容:
 - 添加podling元数据
